@@ -8,3 +8,8 @@
 ### Application-Creation-Personnages let you create your character's abilities.
 ### I developed that while I was discovering more about C#.
 ![Preview](./Preview.png)
+
+## What technologies did I use ? 
+
+- C# (POO, functions, events, collections, abstract classes)
+- Windows Forms (buttons etc.)
